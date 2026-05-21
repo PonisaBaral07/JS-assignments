@@ -1,0 +1,516 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    
+</head>
+<body>
+    <script>
+
+//1.Age Check   
+    //let age= 23;
+    //if(age >= 18){
+    //console.log("Adult");
+      //} 
+     //else{
+    //console.log("Not an adult");
+    //}
+
+
+//2. Number sign
+   // let num=-11;
+
+    //if(num >=0){
+      //  console.log("positive")
+   // }
+   // else{console.log("Negative");
+    //}
+
+
+//3. Even or odd 
+
+    //let num=23;
+    //if(num%2==0){
+       // console.log("even");
+    //}
+    //else{
+     //   console.log("odd");
+    //}
+
+//4.vowel or constant
+
+      /* let ch ='a';
+      if (ch == 'a' || ch == 'e' || ch == 'i' || ch == 'o' || ch == 'u' ||
+        ch == 'A' || ch == 'E' || ch == 'I' || ch == 'O' || ch == 'U') {
+        console.log("Vowel");
+    } else {
+        console.log("Consonant");
+    } */
+
+//5. check zero 
+/*let num=1;
+if(num==0){
+    console.log("true");
+} else {
+console.log("false");}
+*/
+
+
+//6.check multiple of five
+/*let num=25;
+if(num % 5==0){
+    console.log("multiple of five");
+} else {
+console.log("not a multiple of five");}
+*/
+
+
+//7.Greater than 10
+/*let num=11;
+if(num>10){
+    console.log("greater than 10");
+} else {
+console.log("not greater than 10");}
+*/
+
+//8. equality check
+/*let num1=12;
+let num2=13;
+
+if(num1==num2){
+    console.log("equal");
+} else {
+console.log("not equal");}*/
+
+
+//9.string length check
+/*let string="Ponisa";
+if(string.length>5){
+    console.log("long string");
+} else {
+console.log("short string");}
+*/
+
+//10.uppercase check
+/*let string="a";
+if(string==string.toUpperCase){
+    console.log("uppercase");
+} else {
+console.log("lowercase");}
+*/
+
+//11. weekend check
+/*let day="sunday";
+if(day=="friday"){
+console.log("weekend");
+} else {
+console.log("not a weekend");}
+*/
+
+//12.age check
+/*let age=13;
+
+if(age<=12){
+console.log("child");
+} else {
+console.log("not a child");}
+*/
+
+//13.temperature check
+
+/*let temp=30;
+if(temp>=30){
+console.log("hot");
+} else {
+console.log("cold");}
+*/
+
+//14. number range
+/*let num=80;
+if(num>=1 && num <=100){
+    console.log("in range");
+} else {
+console.log("out of range");}
+*/
+
+//15.grades check
+/*let marks=70;
+if(marks>=50){
+    console.log("pass");
+} else {
+console.log("fail");}
+*/
+
+//16. divisibility check
+/*let num=12;
+if(num % 3==0){
+    console.log("divisible");
+} else {
+console.log("non-divisible");}
+
+*/
+
+//17.morning or afternoon
+/*let time=11;
+if(time>=12){
+    console.log("morning");
+} else {
+console.log("afternoon");}
+*/
+
+//18.teenager check
+/*let age=12;
+if(age>=13 && age <=19){
+    console.log("teenager");
+} else {
+console.log("not a teenager");}
+*/
+
+
+//19. string content check
+/*let string="hello";
+if(string.includes("a")){
+    console.log("contains a");
+} else {
+console.log("does not contains a");}
+*/
+
+
+//20.leap year check
+/*let year=2020;
+if ((year % 4 === 0 && year % 100 !== 0) || (year % 400 === 0)) {
+    console.log("Leap year");
+} else {
+    console.log("Not a leap year");
+}*/
+
+//21.Negative check
+/*let num= 12;
+if(num<0){
+    console.log("negative");
+}
+else{
+    console.log("not negative");
+}
+    */
+
+//22.password match
+/*let pass="1234";
+if(pass=="1235"){
+    console.log("access granted");
+}    
+else{
+    console.log("access denied");
+}
+    */
+
+//23. greater number
+/*let num1=20;
+let num2=11;
+if(num1>num2){
+    console.log("first is greater");
+}    
+else{
+    console.log("second is greater");
+}
+    */
+
+//24.prime check
+/*let num =6;
+let isPrime=true;
+
+if(num<=1){
+    isPrime=false;
+}
+else{
+    for(let i=2;i<num;i++){
+        if(num%i==0){
+            isPrime=false;
+            break;
+        }
+    }
+}
+if(isPrime){
+    console.log("prime");
+}
+else{
+    console.log("not prime");
+}
+    */
+
+
+ //25. eligible for discount   
+
+ /*let age=32;
+ if(age>=65){
+    console.log("eligible for senior discount");
+ }
+ else{
+    console.log("not eligible for discount")
+ }*/
+
+
+ //26. string comparison
+ /*let string1="match";
+ let string2="match";
+ if(string1==string2){
+    console.log("Match");
+ }
+ else{
+    console.log("Match");
+ }
+    */
+
+//27. Multiples of 2
+/* let num=13;
+if(num %2==0){
+    console.log("multiple of 2");
+
+}   
+else{
+    console.log("not a multiple of 2");
+} 
+    */
+
+//28. driving license check
+/*let age=12;
+if(age>=18)   {
+    console.log("eligible for driving");
+} 
+else{
+    console.log("not eligible for driving");
+} */
+
+//29.letter case check
+/*let string="a";
+if(string==string.toUpperCase){
+    console.log("uppercase");
+} else {
+console.log("lowercase");}
+*/
+
+//30. Number check
+/*let num=34;
+if(num.length=1){
+    console.log("single-digit number");
+}
+else{
+    console.log("multi-digit number");
+}
+*/
+
+//31. divisibility by 10
+/*let num=200;
+
+if(num%10==0){
+    console.log("divisible by 10");
+}
+else{
+    console.log("not divisible by 10");
+}*/
+
+
+//32. check month
+
+/*let month = 7;
+
+if (
+    month === 1 || 
+    month === 3 || 
+    month === 5 || 
+    month === 7 || 
+    month === 8 || 
+    month === 10 || 
+    month === 12
+) {
+    console.log("31 days");
+} else {
+    console.log("Not 31 days");
+}*/
+
+//33. password length check
+
+/*let pass="1234abcdd";
+
+if(pass.length>=8){
+    console.log("valid password");
+}
+else{
+    console.log("password too short");
+}
+
+*/
+
+//35. grade check
+
+/*let score=89;
+
+if(score >=90){
+    console.log("Grade A");
+}
+else{
+    console.log("Less than Grade A");
+}
+    */
+
+//36. empty string check
+
+/*let string="";
+if(string==""){
+    console.log("empty string");
+}
+else{
+    console.log("not empty");
+}
+    */
+
+//37. multiple of 4
+/*let num=22;
+if(num%4==0){
+    console.log("multiple of 4");
+} 
+else{
+    console.log("not a multiple of 4");
+}
+    */
+//38. Day of the week
+   /* let day="sunday";
+
+    if(day==="sunday"){
+        console.log("sunday");
+    }
+    else{
+        console.log("not sunday");
+    }
+        */
+
+ //39.    string starts with A
+ /*let string="Anjali" ;
+ if(string.startsWith("A")){
+    console.log("starts with A");
+ }   
+ else{
+    console.log("doesnot start wit A");
+ }*/
+
+
+ //40. check for space
+
+ // Check for space
+/*let str = "Hello World";
+
+if (str.includes(" ")) {
+    console.log("Contains space");
+} else {
+    console.log("No space");
+}
+    */
+//41.  string length even
+/*let string="numbers";
+
+if(string.length % 2 ==0){
+    console.log("even length");
+}
+else{
+    console.log("odd length");
+}
+    */
+
+//42.temperature conversion
+
+// Temperature check
+/*let temp = 120;
+
+if (temp > 100) {
+    console.log("Above boiling point");
+} else {
+    console.log("Below boiling point");
+}
+    */
+
+ //43.  work hours check
+ // Work hours check
+/*let time = 14; // 24-hour format
+
+if (time >= 9 && time <= 17) {
+    console.log("Working hours");
+} else {
+    console.log("Off hours");
+}
+    */
+    
+//44.BMI check
+/*let BMI=20.5;
+if(BMI>=18.5 && BMI<=24.9){
+    console.log("healthy");
+}    
+else{
+    console.log("unhealthy");
+}
+    */
+
+//45. check odd number
+/*let num=5;
+if(num%2!=0){
+    console.log("odd");
+}    
+else{
+    console.log("even");
+}
+*/
+//46. check for digit
+/*let num=45;
+
+if(num>=0 && num<=9){
+    console.log("digit");
+}
+else{
+    console.log("not a digit");
+}
+    */
+
+ //47. check for exclamation
+ /*let string="Hello!"
+ if(string.endsWith("!")){
+    console.log("exclamation mark");
+ }   
+ else{
+    console.log("not exclamation mark");
+ }*/
+
+ //48. day check
+ /*let day = "Monday";
+
+if (["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"].includes(day)) {
+    console.log("weekday");
+} else {
+    console.log("not a week day");
+}
+    */
+
+ //49.  check square number
+  /*let num=25;
+  let root= Math.sqrt(num);
+  if(Number.isInteger(root)){
+    console.log("perfect square");
+  }
+  else{
+    console.log("not a perfect square");
+  }*/
+
+ //50.temperature ranges
+ /*let temp = 30;
+if(temp>=15 && temp<=25){
+    console.log("comfortable")
+}
+else{
+    console.log("not comfortable");
+}
+    */
+
+
+</script>
+</body>
+</html>
